@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Bright Future Academy</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--Website header-->
+    <header>
+        <h1>Bright Future Academy</h1>
+        <p>Building Brighter Futures Through Education</p>
+    </header>
+
+    <!--Navigation Menu-->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="programmes.html">Programmes</a></li>
+            <li><a href="news.html">News &amp; Events</a></li>
+            <li><a class="active" href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="contact-hero">
+            <h2>Contact Us</h2>
+            <p>We would be happy to answer your questions and welcome you to our academy.</p>
+        </section>
+
+        <section class="contact-section">
+            <div class="contact-container">
+                <div class="contact-details">
+                    <h2>Get in Touch</h2>
+                    <p>For admissions, programmes or general enquiries, please contact us using the information below.</p>
+
+                    <div class="contact-item">
+                        <h3>Address</h3>
+                        <p>Bright Future Academy Main Campus</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>Phone</h3>
+                        <p>+233 20 7728944</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <p>info@brightfutureacademy.com</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <h3>Office Hours</h3>
+                        <p>Monday - Friday: 8:00 AM - 4:00 PM</p>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contact-form">
+                    <h2>Send Us a Message</h2>
+
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" placeholder="What is your enquiry about?" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="6" placeholder="Write your message here" required></textarea>
+
+                    <button type="submit">Send Message</button>
+                    <p class="form-status" id="form-status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!--Footer-->
+    <footer>
+        <p>&copy; 2026 Bright Future Academy. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
